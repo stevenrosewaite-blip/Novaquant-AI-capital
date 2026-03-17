@@ -1,0 +1,1 @@
+# Novaquant-AI-capital
