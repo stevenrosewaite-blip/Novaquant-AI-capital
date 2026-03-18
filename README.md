@@ -14,7 +14,9 @@
     <h1 class="text-5xl font-bold mb-4">NovaQuant AI Capital</h1>
     <p class="text-xl text-gray-300 mb-6">AI-Powered Investment Strategies for Modern Markets</p>
     <a href="https://wa.me/971XXXXXXXXX" class="bg-green-600 px-6 py-3 rounded-2xl shadow-lg">Message Us on WhatsApp</a>
-  </section>
+  </section><a href="https://wa.me/971508348419" target="_blank" class="bg-green-600 px-6 py-3 rounded-2xl">
+  Message Us on WhatsApp
+  </a>
 
   <!-- ABOUT -->
   <section class="py-16 px-6 max-w-4xl mx-auto">
